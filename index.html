@@ -56,6 +56,20 @@
   .num { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--teal); color: var(--bg); font-weight: 800; margin-right: 8px; }
   .step svg { width: 100%; height: auto; display: block; margin-top: 16px; }
   .note { margin-top: 18px; }
+  .left { text-align: left; margin: 0 0 8px; }
+  .about { max-width: 820px; margin: 8px auto 0; }
+  .about p { color: var(--text); }
+  .hint { text-align: center; color: var(--soft); font-size: 14px; margin: 0; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px; }
+  .features ul { margin: 0; padding-left: 20px; }
+  .features li { margin: 7px 0; color: var(--soft); }
+  .features li b { color: var(--text); }
+  .features a { color: var(--teal); }
+  .faq { display: grid; gap: 12px; max-width: 820px; margin: 0 auto; }
+  .faq summary { cursor: pointer; font-weight: 700; font-size: 18px; list-style-position: outside; }
+  .faq details[open] summary { margin-bottom: 8px; }
+  .faq p { color: var(--soft); }
+  .faq a { color: var(--teal); }
   footer { text-align: center; color: var(--soft); padding: 48px 0 40px; }
   footer a, .note a { color: var(--teal); }
   .by { font-size: 18px; color: var(--text); margin-top: 18px; }
@@ -74,31 +88,93 @@
     <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6.5 10 12 15.5 17.5 10M4 20.5h16"/></svg>
     Download App
   </a>
-  <p class="small">For Android 8 and newer · about 20 MB · free, no ads, no account<br><a href="#install" style="color:var(--teal)">How to install</a></p>
+  <p class="small">For Android 8 and newer · about 20 MB · free, no ads, no account<br><a href="#install" style="color:var(--teal)">How to install</a> · <a href="#faq" style="color:var(--teal)">Questions</a></p>
 </header>
 
 <main>
-<h2>See the app</h2>
-<div class="shots" tabindex="0" role="region" aria-label="Pictures of the app">
-  <figure><img src="img/home.webp" alt="Home: next prayer, last read and the main features" width="420" height="933"><figcaption>Home</figcaption></figure>
-  <figure><img src="img/reader.webp" alt="The Quran reader" width="420" height="933" loading="lazy"><figcaption>Read the Quran</figcaption></figure>
-  <figure><img src="img/namaz.webp" alt="Prayer times of the day" width="420" height="933" loading="lazy"><figcaption>Prayer times</figcaption></figure>
-  <figure><img src="img/more.webp" alt="All features of the app" width="420" height="933" loading="lazy"><figcaption>Everything in one place</figcaption></figure>
-  <figure><img src="img/zakat.webp" alt="The zakat calculator" width="420" height="933" loading="lazy"><figcaption>Zakat calculator</figcaption></figure>
-  <figure><img src="img/calendar.webp" alt="The Islamic calendar" width="420" height="933" loading="lazy"><figcaption>Islamic calendar</figcaption></figure>
-</div>
+<section class="about card">
+  <h2 class="left">What is Al Quran Kareem?</h2>
+  <p>Al Quran Kareem is a free Android app for reading, listening to and learning the Holy Quran. It also helps with daily worship: prayer times with the adhan, the Qibla, duas, hadith, Ramadan and more. The app is in English and Urdu, has no ads and no account, and your data stays on your phone. The Quran text works without internet.</p>
+</section>
 
-<h2>What you can do</h2>
-<div class="grid">
-  <div class="card"><h3>Read the Quran</h3><p>Uthmani and Indo-Pak script. It works without internet. Bookmarks, search, and it opens where you stopped.</p></div>
-  <div class="card"><h3>Understand it</h3><p>Urdu translation in the app. Download more translations and tafseers. See the Urdu meaning of each word online.</p></div>
-  <div class="card"><h3>Listen</h3><p>Well-known reciters, with the ayah marked as it plays. Repeat, change the speed, and listen with the screen off. Needs internet.</p></div>
-  <div class="card"><h3>Prayer times and adhan</h3><p>Times for your place, adhan alerts, reminders, jamaat times, Qibla, and widgets for your home screen.</p></div>
-  <div class="card"><h3>Hadith and duas</h3><p>Download hadith books and search in them. Masnoon duas with their references.</p></div>
-  <div class="card"><h3>Learn and remember</h3><p>Tajweed lessons, hifz practice, a daily reading goal and Khatam.</p></div>
-  <div class="card"><h3>Ramadan, Jumma, Hajj</h3><p>Sehri and iftar times, Jumma reminders, a Hajj and Umrah guide, and an Islamic calendar.</p></div>
-  <div class="card"><h3>Every day</h3><p>Tasbih, a qaza counter, a zakat calculator, and your own PDF books.</p></div>
-  <div class="card"><h3>Easy updates</h3><p>The app tells you when there is a new version. You can install it inside the app and keep your data.</p></div>
+<h2>See the app</h2>
+<div class="shots" tabindex="0" role="region" aria-label="Pictures of the app. Scroll sideways for more.">
+  <figure><img src="img/home.webp" alt="Home with the next prayer, today's goal and the main features" width="420" height="933"><figcaption>Home</figcaption></figure>
+  <figure><img src="img/reader.webp" alt="The Quran reader in Uthmani script" width="420" height="933" loading="lazy"><figcaption>Quran reader</figcaption></figure>
+  <figure><img src="img/audio.webp" alt="Audio Quran with a surah playing" width="420" height="933" loading="lazy"><figcaption>Audio Quran</figcaption></figure>
+  <figure><img src="img/namaz.webp" alt="Prayer times of the day" width="420" height="933" loading="lazy"><figcaption>Prayer times</figcaption></figure>
+  <figure><img src="img/hadith.webp" alt="The hadith books" width="420" height="933" loading="lazy"><figcaption>Ahadith</figcaption></figure>
+  <figure><img src="img/dark.webp" alt="Home in the dark theme" width="420" height="933" loading="lazy"><figcaption>Dark theme</figcaption></figure>
+  <figure><img src="img/urdu.webp" alt="The app in Urdu" width="420" height="933" loading="lazy"><figcaption>In Urdu</figcaption></figure>
+  <figure><img src="img/calendar.webp" alt="The Islamic calendar with the important days" width="420" height="933" loading="lazy"><figcaption>Islamic calendar</figcaption></figure>
+</div>
+<p class="hint">Scroll sideways to see more pictures.</p>
+
+<h2>All features</h2>
+<div class="features">
+  <section class="card">
+    <h3>📖 Quran</h3>
+    <ul>
+      <li><b>Quran reader:</b> Uthmani or Indo-Pak script, page by page or scrolling, without internet.</li>
+      <li><b>Translation:</b> Urdu translation in the app, and more Urdu and English translations to download.</li>
+      <li><b>Word by word:</b> the Urdu meaning under every word (needs internet).</li>
+      <li><b>Tafseer:</b> five tafseers in Urdu and English to download, ayah by ayah.</li>
+      <li><b>Search and Go to:</b> find a surah, juz, page, ruku or ayah in a moment.</li>
+      <li><b>Bookmarks and last read:</b> save ayahs and open the Quran where you stopped.</li>
+      <li><b>Reading options:</b> text size, page colour, auto-scroll and signs of ruku, sajda and juz.</li>
+      <li><b>Share an ayah:</b> as text or as a beautiful picture with six backgrounds.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h3>🎧 Listen and learn</h3>
+    <ul>
+      <li><b>Audio Quran:</b> eight well-known reciters, with the ayah marked as it plays (needs internet).</li>
+      <li><b>Player:</b> repeat an ayah, ruku, page or surah, change the speed, and listen with the screen off.</li>
+      <li><b>Hifz:</b> repeat a part, hide the words and test yourself.</li>
+      <li><b>Tajweed course:</b> 20 lessons in the Noorani Qaida order; record yourself and compare with the qari.</li>
+      <li><b>Daily goal and Khatam:</b> a reading goal for each day, days in a row, and your Khatams.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h3>🕌 Namaz</h3>
+    <ul>
+      <li><b>Prayer times:</b> for your place, worked out on your phone, with Hanafi Asr and the Karachi method.</li>
+      <li><b>Adhan:</b> Makkah or Madina adhan, sound, vibration or silent, for each prayer.</li>
+      <li><b>Reminders:</b> before each prayer, and before the jamaat time of your mosque.</li>
+      <li><b>Qibla:</b> a compass that points to the Kaaba.</li>
+      <li><b>Widgets:</b> the next prayer and the Ayat of the Day on your home screen.</li>
+      <li><b>Qaza:</b> count missed prayers, witr and fasts, and mark them when made up.</li>
+      <li><b>Tasbih:</b> a counter for dhikr that keeps your counts.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h3>📚 Hadith and duas</h3>
+    <ul>
+      <li><b>15 hadith books:</b> Sahih al-Bukhari, Sahih Muslim, the Sunan and more, in Arabic, Urdu and English, to download.</li>
+      <li><b>Hadith search:</b> by words, by narrator, or by voice.</li>
+      <li><b>Masnoon duas:</b> for every part of the day, with their references.</li>
+      <li><b>Kutub Khana:</b> read your own PDF books inside the app.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h3>🌙 Special days</h3>
+    <ul>
+      <li><b>Ramadan:</b> sehri and iftar times with reminders, taraweeh plan and a special theme.</li>
+      <li><b>Jumma:</b> Surah al-Kahf, durood, the sunnahs and three Friday reminders.</li>
+      <li><b>Hajj and Umrah:</b> a step-by-step guide in Urdu and English, with maps and a checklist.</li>
+      <li><b>Islamic calendar:</b> Hijri and Gregorian dates and the important days.</li>
+      <li><b>Zakat calculator:</b> gold by karat, silver, cash, trade goods and debts, in tola or gram.</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h3>✨ Made for you</h3>
+    <ul>
+      <li><b>English and Urdu:</b> the whole app in both languages.</li>
+      <li><b>Four themes:</b> morning, day, evening and night, by themselves with the prayer times or as you choose.</li>
+      <li><b>Easy updates:</b> the app tells you about a new version and installs it inside the app.</li>
+      <li><b>Private:</b> no ads, no account, no tracking. <a href="privacy.html">Privacy Policy</a></li>
+    </ul>
+  </section>
 </div>
 
 <h2 id="install">How to install</h2>
@@ -155,6 +231,28 @@
   </section>
 </div>
 <p class="card note">The words can look a little different on your phone. Please download the app only from this page or from <a href="https://github.com/quranappofficial0-cloud/alquran-app/releases">its releases on GitHub</a>.</p>
+
+<h2 id="faq">Questions and answers</h2>
+<div class="faq">
+  <details class="card"><summary>Why does Play Protect show a warning?</summary>
+    <p>Google Play Protect checks apps that do not come from Google Play. It does not know this app yet, because it is installed from this page and not from the Play Store. Let it scan the app if it offers to. If the file came from this page and nothing harmful is found, tap <b>More details</b> and then <b>Install anyway</b>. Keep Play Protect turned on. If it ever says that the app is harmful, do not install it.</p></details>
+  <details class="card"><summary>How do I update the app?</summary>
+    <p>You do not need to download it again. When there is a new version, the app shows <b>New update available</b>. Tap <b>Update Now</b>, then <b>Install</b>. The first time, Android asks you to allow the app to install its update. You can also look yourself: <b>Settings → Check for updates</b>. Your bookmarks, settings and other data stay.</p></details>
+  <details class="card"><summary>Is the app free? Does it have ads?</summary>
+    <p>Yes, it is free. There are no ads, no purchases and no account.</p></details>
+  <details class="card"><summary>Does it work without internet?</summary>
+    <p>Yes. The Quran text, the Urdu translation, prayer times, the adhan, Qibla, duas, tasbih and most other features work offline. You need internet to listen to recitations, for the word-by-word meanings, to download books and translations, and for updates. Downloaded books then work offline too.</p></details>
+  <details class="card"><summary>Why does it ask for my location?</summary>
+    <p>Only for prayer times and the Qibla, and only the approximate location. You can say no and choose your city instead. Prayer times are worked out on your phone.</p></details>
+  <details class="card"><summary>The adhan did not sound. What can I do?</summary>
+    <p>Allow notifications and “Alarms and reminders” for the app (the app shows a button for this). On some phones, turn off battery saving for the app as well. On silent the app shows a quiet notification, and on vibrate it vibrates. A volume button stops a playing adhan.</p></details>
+  <details class="card"><summary>Which phones can use it?</summary>
+    <p>Android 8 or newer. The download is about 20 MB. Books and translations that you download need more space.</p></details>
+  <details class="card"><summary>Is my data safe?</summary>
+    <p>Your data is saved on your phone, and we have no server. Read the <a href="privacy.html">Privacy Policy</a> to see which services the app uses for its online features.</p></details>
+  <details class="card"><summary>I found a mistake, or I have an idea.</summary>
+    <p>Please write to us: <a href="mailto:quranappofficial0@gmail.com">quranappofficial0@gmail.com</a>. You can also use <b>Settings → Feedback</b> in the app.</p></details>
+</div>
 </main>
 
 <footer>
