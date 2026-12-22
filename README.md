@@ -88,6 +88,6 @@ The [website](https://quranappofficial0-cloud.github.io/alquran-app/#install) sh
 
 Every version is under [Releases](https://github.com/quranappofficial0-cloud/alquran-app/releases). `update.json` is for updates inside the app; you do not need to download it.
 
-Some texts, recordings and photos in the app belong to other people, and not all written permissions have been received. The sources are in the app under Settings → Credits. If something is yours and you want it removed, please open an [issue](https://github.com/quranappofficial0-cloud/alquran-app/issues).
+Some texts, recordings and photos in the app belong to other people, and not all written permissions have been received. The sources and licences are on the [Credits page](https://quranappofficial0-cloud.github.io/alquran-app/credits.html). If something is yours and you want it removed, please open an [issue](https://github.com/quranappofficial0-cloud/alquran-app/issues).
 
 Made with ❤️ by Ali Aqdas
